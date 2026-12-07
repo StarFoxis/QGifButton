@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/indicator_hover.gif</file>
+        <file>icons/indicator_pressed.gif</file>
+        <file>icons/indicator_active.gif</file>
+        <file>icons/indicator_default.gif</file>
+    </qresource>
+</RCC>
